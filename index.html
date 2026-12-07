@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Encontre vagas de emprego compatíveis com suas habilidades usando o SkillMatch">
+    
+    <title>SkillMatch | Encontre sua próxima oportunidade</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">SkillMatch</a>
+        </nav>
+    </header>
+    <main>
+        <section id="inicio">
+            <h1>Encontre vagas compatíveis com suas habilidades</h1>
+            <p>
+                Informe suas habilidades e descubra quais oportunidades combinam com seu perfil.
+            </p>
+            
+            <form id="form-perfil">
+
+                <div>
+                    <label for="nome">Seu nome:</label>
+
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+                <div>
+
+                <label for="area">Área de interesse</label>
+
+                <select id="area" name="area" required>
+
+                    <option value="">Selecione uma área</option>
+                    
+                    <option value="Front-End">Front-End</option>
+
+                    <option value="Back-End">Back-End</option>
+
+                    <option value="Full-Stack">Full-Stack</option>
+                    
+
+                </select>
+                </div>
+
+                <div>
+
+                    <label for="experiencia">Tempo de experiência (em anos):</label>
+
+                    <input type="number" id="experiencia" name="experiencia" min="0"
+                    step="1" value="0" required>
+                </div>
+
+                <fieldset>
+
+                    <legend>Quais habilidades você possui?</legend>
+
+                    <div>
+                        <input type="checkbox" id="html" name="habilidades" value="HTML">
+                        <label for="html">HTML</label>
+                    </div>
+
+                <div>
+                    <input type="checkbox" id="css" name="habilidades" value="CSS">
+                    <label for="css">CSS</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="javascript" name="habilidades" value="JavaScript">
+                    <label for="javascript">JavaScript</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="git" name="habilidades" value="Git">
+                    <label for="git">Git</label>
+                </div>
+            
+                </fieldset>
+
+                <button type="submit">
+                    Analisar compatibilidade
+
+                </button>
+
+            </form>
+
+        </section>
+
+        <section id="resultados">
+
+            <h2>Suas oportunidades</h2>
+
+            <div id="melhor-vaga"></div>
+
+            <div id="lista-vagas"></div>
+
+            <div id="recomendacao"></div>
+
+        </section>
+
+    </main>
+    
+    <footer>
+        <p>SkillMatch © 2026</p>
+    </footer>
+    
+</body>
+
+</html>
